@@ -9,7 +9,7 @@
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="website" property="og:type"/>
 <meta content="Emergency Plumbing Repair in Westminster, CO | 24/7 Plumber" property="og:title"/>
 <meta content="Emergency plumber in Westminster, CO for leaks, fixtures, valves, and no water calls. 24/7 dispatch and a Call (303) 552-3896." property="og:description"/>
@@ -170,6 +170,25 @@
  }
 }
 </script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="verified-b12-viewport">@media(max-width:900px){button[data-menu-fit]{display:inline-grid!important;place-items:center;min-width:44px;min-height:44px;padding:7px!important;border-radius:7px;color:#172d43!important;background:#fff!important;border:1px solid #718298!important}button[data-menu-fit]>span:not(.menu-fit-lines){display:none!important}button[data-menu-fit]:before,button[data-menu-fit]:after{content:none!important}button[data-menu-fit] .menu-fit-lines{display:block!important;width:22px;height:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-close-fit]{min-width:44px;min-height:44px}button[data-new-close]{display:block;margin:0 14px 12px auto;padding:8px 12px;background:#fff;color:#172d43;border:1px solid #68788a;border-radius:6px;font-weight:700}}</style>
 </head><body>
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="masthead"><div class="wrap">
@@ -182,7 +201,7 @@
 </div></div>
 <nav aria-label="Primary" class="navrule">
 <div class="wrap">
-<button aria-expanded="false" aria-label="Open menu" class="hamburger"></button>
+<button aria-expanded="false" aria-label="Open menu" class="hamburger" data-menu-fit="true"><span class="menu-fit-lines" aria-hidden="true"></span></button>
 <div class="navlinks">
 <a href="/">Home</a>
 <div class="hasdrop"><a aria-haspopup="true" href="/services/">Services ▾</a>
@@ -211,7 +230,7 @@
 </div>
 </nav>
 <div class="mobile-menu">
-<div class="mm-top"><span class="mm-brand-text">Westminster Express Plumbing</span><button aria-label="Close menu" class="mm-close">×</button></div>
+<div class="mm-top"><span class="mm-brand-text">Westminster Express Plumbing</span><button aria-label="Close menu" class="mm-close" data-close-fit="true">×</button></div>
 <a href="/">Home</a>
 <h4>Top Services</h4>
 <a href="/tankless-water-heater-service/">Tankless Water Heater Service</a>
@@ -238,6 +257,7 @@
 <div class="wrap hero-solo">
 <div>
 <h1>Emergency &amp; General Plumbing Repair in Westminster, CO</h1>
+<p class="service-hero-intake">When you call, tell us which fixture or room is affected, and what happened just before the problem started.</p>
 <p class="lead">Local Westminster plumbers, same-day service in most cases.</p>
 <div class="cta-row"><a class="btn" href="tel:+13035523896">☎ Call (303) 552-3896</a><a class="btn ghost" href="#faq">Common Questions</a></div>
 </div>
@@ -247,6 +267,18 @@
 <h2>When It's Not a Big Job, Just an Annoying One</h2>
 <p>Not every plumbing problem is a burst pipe or a dead water heater. A dripping faucet, a running toilet, a loose fixture, or a slow leak under a sink are all real problems worth fixing before they get worse or waste water month after month.</p>
 <p>We run general repair calls the same day or next day in most cases, since these jobs don't carry the same urgency as an active leak but shouldn't sit for weeks either.</p>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumbing repair?</strong><p class="body-dispatch-text">Tell us which fixture or room is affected and when the problem started.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-e2" aria-labelledby="leadsmart-intake-e2-title">
+<h2 id="leadsmart-intake-e2-title">Water service line leaks and pressure changes</h2>
+<p>Call about a main water line leak, sudden loss of water pressure or no running water at any tap. Note whether the pressure is low or high at every fixture, and whether a noisy pipe bangs when a tap or appliance shuts off. Water hammer, a fixture fault and a service-line leak need different checks; mention wet ground near the meter if you see it.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-x0" aria-labelledby="leadsmart-intake-x0-title">
+<h2 id="leadsmart-intake-x0-title">Mobile-home plumbing and plumbing vent repair</h2>
+<p>For a mobile or manufactured home plumbing repair, mention whether the failed line is accessible underneath. For plumbing vent repair, describe which drains gurgle or smell and what was running. Vent repair is different from clearing a blockage or replacing a supply line.</p>
+</section>
 <h2>Emergency Plumber Dispatch for Any Plumbing Problem</h2>
 <p>People call us as an emergency plumber for many different problems, including a leak that will not stop, no water at all, water coming through a wall, or a fixture that failed in the middle of the night. If water is moving where it should not, treat it as an emergency and call.</p>
 <p>Our 24/7 line is answered around the clock. We put active leaks and flooding ahead of scheduled work.</p>
@@ -294,7 +326,7 @@
 <ul>
 <li>Price confirmed before work starts</li>
 <li>In Colorado</li>
-<li>Same-day service in most cases, 24/7 dispatch</li>
+<li>Service in most cases, 24/7 dispatch</li>
 <li>Serving Westminster, Broomfield, Arvada, and nearby</li>
 </ul>
 <p class="sidelink">Related: <a href="/leak-detection/">Leak Detection</a></p>

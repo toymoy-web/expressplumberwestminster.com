@@ -9,7 +9,7 @@
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="website" property="og:type"/>
 <meta content="Tankless Water Heater Service in Westminster, CO | 24/7" property="og:title"/>
 <meta content="Tankless Water Heater Service in Westminster, CO. Real diagnosis, honest options. Call (303) 552-3896 for service." property="og:description"/>
@@ -170,6 +170,26 @@
  }
 }
 </script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="verified-b12-viewport">@media(max-width:900px){button[data-menu-fit]{display:inline-grid!important;place-items:center;min-width:44px;min-height:44px;padding:7px!important;border-radius:7px;color:#172d43!important;background:#fff!important;border:1px solid #718298!important}button[data-menu-fit]>span:not(.menu-fit-lines){display:none!important}button[data-menu-fit]:before,button[data-menu-fit]:after{content:none!important}button[data-menu-fit] .menu-fit-lines{display:block!important;width:22px;height:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-close-fit]{min-width:44px;min-height:44px}button[data-new-close]{display:block;margin:0 14px 12px auto;padding:8px 12px;background:#fff;color:#172d43;border:1px solid #68788a;border-radius:6px;font-weight:700}}[data-b12-in-column]{max-width:100%;box-sizing:border-box;margin-inline:0!important}[data-b12-compact]{margin-block:clamp(1.05rem,1.3vw,1.2rem)!important}[data-b12-pre]{padding-bottom:12px!important;margin-bottom:0!important}[data-b12-pre]>:last-child,[data-b12-pre]>:last-child>:last-child{margin-bottom:0!important}[data-b12-shell]{padding-top:12px!important;margin-top:0!important}[data-b12-next]{padding-top:12px!important;margin-top:0!important}[data-b12-next]>:first-child{margin-top:0!important}</style>
+<style>[data-b12-bottom-fit]{padding-bottom:22px!important}</style>
 </head><body>
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="masthead"><div class="wrap">
@@ -182,7 +202,7 @@
 </div></div>
 <nav aria-label="Primary" class="navrule">
 <div class="wrap">
-<button aria-expanded="false" aria-label="Open menu" class="hamburger"></button>
+<button aria-expanded="false" aria-label="Open menu" class="hamburger" data-menu-fit="true"><span class="menu-fit-lines" aria-hidden="true"></span></button>
 <div class="navlinks">
 <a href="/">Home</a>
 <div class="hasdrop"><a aria-haspopup="true" href="/services/">Services ▾</a>
@@ -211,7 +231,7 @@
 </div>
 </nav>
 <div class="mobile-menu">
-<div class="mm-top"><span class="mm-brand-text">Westminster Express Plumbing</span><button aria-label="Close menu" class="mm-close">×</button></div>
+<div class="mm-top"><span class="mm-brand-text">Westminster Express Plumbing</span><button aria-label="Close menu" class="mm-close" data-close-fit="true">×</button></div>
 <a href="/">Home</a>
 <h4>Top Services</h4>
 <a href="/tankless-water-heater-service/">Tankless Water Heater Service</a>
@@ -238,16 +258,33 @@
 <div class="wrap hero-solo">
 <div>
 <h1>Tankless Water Heater Service in Westminster, CO</h1>
+<p class="service-hero-intake">When you call, tell us if you need an install, a flush or help with a unit that stopped working.</p>
 <p class="lead">Real diagnosis before any repair, with the price confirmed by phone.</p>
 <div class="cta-row"><a class="btn" href="tel:+13035523896">☎ Call (303) 552-3896</a><a class="btn ghost" href="#faq">Common Questions</a></div>
 </div>
 </div></section>
-<section class="sec sec--tight"><div class="wrap"><div class="card"><h2 class="card-title">Running Out of Hot Water With No Tank in Sight?</h2><p>If your Westminster home has an on-demand unit and the water is running lukewarm, cutting out, or scaling faster than it used to, you're describing what plumbers call tankless water heater service, not a full replacement. Most of these calls are a flush, a descale, or a sensor issue rather than a dead unit.</p></div></div></section>
+<section class="sec sec--tight" data-b12-bottom-fit="true"><div class="wrap"><div class="card"><h2 class="card-title">Running Out of Hot Water With No Tank in Sight?</h2><p>If your Westminster home has an on-demand unit and the water is running lukewarm, cutting out, or scaling faster than it used to, you're describing what plumbers call tankless water heater service, not a full replacement. Most of these calls are a flush, a descale, or a sensor issue rather than a dead unit.</p></div>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-b12-in-column="true" data-b12-compact="true"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Calling about a tankless heater?</strong><p class="body-dispatch-text">Tell us if you need a flush, have an error code or are planning an installation.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
+</div></section>
+
+
 <section class="sec sec--tight"><div class="wrap twocol">
 <article>
 <h2>Why Tankless Units Need Their Own Service Routine</h2>
 <p>A tankless water heater doesn't fail the way a tank does. Instead of slowly rusting out, it scales up on the inside of its heat exchanger, and Most of Westminster's tap water arrives via Westy Water from Clear Creek near Golden, and that supply runs harder than a lot of newcomers expect coming from softer-water states. hard water speeds that process considerably.</p>
 <p>Left unflushed, mineral buildup restricts flow through the narrow passages the unit depends on, which is what actually causes the two most common complaints: water that starts hot and fades, and a unit that short-cycles between temperatures.</p>
+
+<section class="leadsmart-intake" id="leadsmart-intake-h1" aria-labelledby="leadsmart-intake-h1-title">
+<h2 id="leadsmart-intake-h1-title">Tankless installation, repair and flushing</h2>
+<p>For a tankless call, say whether this is a new installation, an error or loss of hot water, or a flush and descale. Have the fuel type and any display code ready. Note if only a distant tap is slow or the heater cuts out during use; those point to different checks.</p>
+<p>Rheem, Rinnai and Navien are examples of labels you might see. Give us the brand and the fuel type if you know them; the name alone does not decide which service fits.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-h3" aria-labelledby="leadsmart-intake-h3-title">
+<h2 id="leadsmart-intake-h3-title">Hot-water recirculation pumps</h2>
+<p>If a far bathroom takes longer than the kitchen to get hot water, report how long you wait and whether the system already has a recirculation pump. Adding, repairing and replacing a pump are different jobs. The heater and return-pipe layout determine which options fit.</p>
+<p>Grundfos and Taco are examples of hot-water recirculation pump brands. If a pump is already installed, mention the brand and where the pump sits when you call.</p>
+</section>
 <h2>What a Real Service Visit Covers</h2>
 <p>A proper visit isolates the unit with its service valves, runs a descaling solution through a closed loop for roughly 45 minutes to an hour, and flushes the lines clean before checking the inlet filter and igniter.</p>
 <p>We also pull the error code history off the unit's display, since most tankless brands log the exact fault rather than leaving a technician guessing.</p>
@@ -275,7 +312,7 @@
 <ul>
 <li>Price confirmed before work starts</li>
 <li>In Colorado</li>
-<li>Same-day service in most cases, 24/7 dispatch</li>
+<li>Service in most cases, 24/7 dispatch</li>
 <li>Serving Westminster, Broomfield, Arvada, and nearby</li>
 </ul>
 <p class="sidelink">Related: <a href="/water-heater-repair/">Water Heater Repair</a></p>

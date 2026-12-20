@@ -9,7 +9,7 @@
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="website" property="og:type"/>
 <meta content="Emergency Plumber Commerce City CO 80022 | Westminster Express" property="og:title"/>
 <meta content="Local 24/7 emergency plumber serving Commerce City, CO from Westminster Express Plumbing. Water heater repair and commercial plumbing. Call now." property="og:description"/>
@@ -169,6 +169,16 @@
  }
 }
 </script>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="verified-b12-viewport">@media(max-width:900px){button[data-menu-fit]{display:inline-grid!important;place-items:center;min-width:44px;min-height:44px;padding:7px!important;border-radius:7px;color:#172d43!important;background:#fff!important;border:1px solid #718298!important}button[data-menu-fit]>span:not(.menu-fit-lines){display:none!important}button[data-menu-fit]:before,button[data-menu-fit]:after{content:none!important}button[data-menu-fit] .menu-fit-lines{display:block!important;width:22px;height:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-close-fit]{min-width:44px;min-height:44px}button[data-new-close]{display:block;margin:0 14px 12px auto;padding:8px 12px;background:#fff;color:#172d43;border:1px solid #68788a;border-radius:6px;font-weight:700}}</style>
 </head><body>
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="masthead"><div class="wrap">
@@ -181,7 +191,7 @@
 </div></div>
 <nav aria-label="Primary" class="navrule">
 <div class="wrap">
-<button aria-expanded="false" aria-label="Open menu" class="hamburger"></button>
+<button aria-expanded="false" aria-label="Open menu" class="hamburger" data-menu-fit="true"><span class="menu-fit-lines" aria-hidden="true"></span></button>
 <div class="navlinks">
 <a href="/">Home</a>
 <div class="hasdrop"><a aria-haspopup="true" href="/services/">Services ▾</a>
@@ -210,7 +220,7 @@
 </div>
 </nav>
 <div class="mobile-menu">
-<div class="mm-top"><span class="mm-brand-text">Westminster Express Plumbing</span><button aria-label="Close menu" class="mm-close">×</button></div>
+<div class="mm-top"><span class="mm-brand-text">Westminster Express Plumbing</span><button aria-label="Close menu" class="mm-close" data-close-fit="true">×</button></div>
 <a href="/">Home</a>
 <h4>Top Services</h4>
 <a href="/tankless-water-heater-service/">Tankless Water Heater Service</a>
@@ -252,6 +262,8 @@
 <h2>Two Cities Inside One: Old Commerce City and the New North</h2>
 <p>Commerce City incorporated in 1952 as Commerce Town, built from neighborhoods such as Rose Hill and southern Adams City, and it annexed part of the old railroad town of Derby in 1962. It is now a home rule city of more than 62,000 people and has grown quickly in recent decades.</p>
 <p>That history splits the plumbing work into two different worlds. The older southern neighborhoods around Rose Hill, Adams City, and Derby carry original lines from the postwar decades, while northern subdivisions such as Eagle Creek and Reunion were built out more recently with modern PEX and PVC.</p>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
 <h2>Plains Wind, the South Platte, and Groundwater</h2>
 <p>Commerce City sits along the South Platte River at roughly 5,160 feet, on flatter and more exposed ground than the foothill side of the metro. Wind-driven cold makes exposed outdoor spigots, garage supply lines, and crawl space pipe the usual freeze casualties.</p>
 <p>The river bottom and the former Arsenal lands also mean groundwater can sit closer to the surface in some parts of the city. Basements in lower-lying neighborhoods are worth a sump pump test before spring melt.</p>
@@ -271,12 +283,12 @@
 <aside aria-label="Call a plumber" class="sidecard">
 <p class="kick">24/7 Emergency Line Open</p>
 <h3>Commerce City plumber on call</h3>
-<p>Emergency dispatch for Commerce City homes and businesses, any hour.</p>
+<p>Call dispatch to check availability.</p>
 <a class="btn" href="tel:+13035523896">☎ Call (303) 552-3896</a>
 <ul>
 <li>Price confirmed before work starts</li>
 <li>In Colorado</li>
-<li>Same-day service in most cases, 24/7 dispatch</li>
+<li>Service in most cases, 24/7 dispatch</li>
 <li>ZIP codes 80022, 80640, 80216</li>
 </ul>
 <p class="sidelink">Related: <a href="/plumber-broomfield-co/">Broomfield</a></p>

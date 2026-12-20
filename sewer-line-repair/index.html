@@ -9,7 +9,7 @@
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="website" property="og:type"/>
 <meta content="Emergency Sewer Line Repair in Westminster, CO | 24/7 Plumber" property="og:title"/>
 <meta content="24/7 emergency response. Sewer Line Repair in Westminster, CO. Real diagnosis, honest options. Call (303) 552-3896 for 24/7..." property="og:description"/>
@@ -170,6 +170,25 @@
  }
 }
 </script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="verified-b12-viewport">@media(max-width:900px){button[data-menu-fit]{display:inline-grid!important;place-items:center;min-width:44px;min-height:44px;padding:7px!important;border-radius:7px;color:#172d43!important;background:#fff!important;border:1px solid #718298!important}button[data-menu-fit]>span:not(.menu-fit-lines){display:none!important}button[data-menu-fit]:before,button[data-menu-fit]:after{content:none!important}button[data-menu-fit] .menu-fit-lines{display:block!important;width:22px;height:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-close-fit]{min-width:44px;min-height:44px}button[data-new-close]{display:block;margin:0 14px 12px auto;padding:8px 12px;background:#fff;color:#172d43;border:1px solid #68788a;border-radius:6px;font-weight:700}}</style>
 </head><body>
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="masthead"><div class="wrap">
@@ -182,7 +201,7 @@
 </div></div>
 <nav aria-label="Primary" class="navrule">
 <div class="wrap">
-<button aria-expanded="false" aria-label="Open menu" class="hamburger"></button>
+<button aria-expanded="false" aria-label="Open menu" class="hamburger" data-menu-fit="true"><span class="menu-fit-lines" aria-hidden="true"></span></button>
 <div class="navlinks">
 <a href="/">Home</a>
 <div class="hasdrop"><a aria-haspopup="true" href="/services/">Services ▾</a>
@@ -211,7 +230,7 @@
 </div>
 </nav>
 <div class="mobile-menu">
-<div class="mm-top"><span class="mm-brand-text">Westminster Express Plumbing</span><button aria-label="Close menu" class="mm-close">×</button></div>
+<div class="mm-top"><span class="mm-brand-text">Westminster Express Plumbing</span><button aria-label="Close menu" class="mm-close" data-close-fit="true">×</button></div>
 <a href="/">Home</a>
 <h4>Top Services</h4>
 <a href="/tankless-water-heater-service/">Tankless Water Heater Service</a>
@@ -238,6 +257,7 @@
 <div class="wrap hero-solo">
 <div>
 <h1>Emergency Sewer Line Repair in Westminster, CO</h1>
+<p class="service-hero-intake">When you call, tell us which fixtures back up and whether you already have a sewer camera report.</p>
 <p class="lead">Local Westminster plumbers, same-day service in most cases.</p>
 <div class="cta-row"><a class="btn" href="tel:+13035523896">☎ Call (303) 552-3896</a><a class="btn ghost" href="#faq">Common Questions</a></div>
 </div>
@@ -247,6 +267,28 @@
 <h2>Backups, Slow Drains, and Sewer Odors</h2>
 <p>A sewer line problem usually shows up first as a slow drain that affects the whole house rather than one fixture, sometimes paired with gurgling from toilets or a sewage smell near a floor drain or cleanout.</p>
 <p>We treat an active backup into the home as an emergency, since sewage in a living space is a health issue on top of the plumbing problem itself.</p>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Dealing with a repeat sewer problem?</strong><p class="body-dispatch-text">Mention any camera report and whether wastewater is coming back into the building.</p></div><a class="body-dispatch-call" href="tel:+13035523896">Call (303) 552-3896</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-s0" aria-labelledby="leadsmart-intake-s0-title">
+<h2 id="leadsmart-intake-s0-title">Emergency sewer backups, odors and roots</h2>
+<p>For an emergency sewer backup, tell us whether sewage comes up through a basement drain, bathtub or shower, and whether using another fixture sets it off. Say if there is a sewer odor without standing water. For repeat clogs, mention whether a prior camera visit found roots and whether you are calling about root removal or another inspection.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-s1" aria-labelledby="leadsmart-intake-s1-title">
+<h2 id="leadsmart-intake-s1-title">Sewer line repair, replacement and trenchless methods</h2>
+<p>Describe any crack, collapse, belly or damaged joint found on inspection. A cast iron, clay or Orangeburg sewer line can raise different replacement questions. Ask whether a short repair, open excavation, trenchless pipe lining or pipe bursting fits the condition and access. Lining and replacement are not the same job.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-s3" aria-labelledby="leadsmart-intake-s3-title">
+<h2 id="leadsmart-intake-s3-title">Sewer cleanout repair or installation</h2>
+<p>Call about installing a new sewer cleanout, repairing a damaged one or replacing a broken cap. A usable cleanout gives access for clearing and camera work. Tell us if wastewater is coming through it; that can point to a blockage beyond the access opening.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-p1" aria-labelledby="leadsmart-intake-p1-title">
+<h2 id="leadsmart-intake-p1-title">Basement bathroom plumbing and backwater valves</h2>
+<p>Tell us whether the bathroom is below the sewer line and whether the job is a new connection, pump or drain issue, or a backwater valve. A backwater valve limits reverse flow on a drain; it is not a drinking-water backflow assembly. The existing drainage layout determines what needs inspection before installation.</p>
+</section>
 <h2>Emergency Sewer Backup and Line Failure Response</h2>
 <p>Sewage coming up in a shower, a basement floor drain, or a toilet that will not flush is a health issue as well as a plumbing one. Call our 24/7 line right away and keep water use to a minimum until we arrive.</p>
 <p>Westminster's utility explains that the city owns the main under the road and the property owner is responsible for the lateral from the property to that main. A manhole cover nearby often signals a city main. If our camera shows the problem is on the city's side, the city's wastewater crew at 303-658-2500 handles it, and we will tell you which side it is on.</p>
@@ -290,7 +332,7 @@
 <ul>
 <li>Price confirmed before work starts</li>
 <li>In Colorado</li>
-<li>Same-day service in most cases, 24/7 dispatch</li>
+<li>Service in most cases, 24/7 dispatch</li>
 <li>Serving Westminster, Broomfield, Arvada, and nearby</li>
 </ul>
 <p class="sidelink">Related: <a href="/sewer-camera-inspection/">Sewer Camera Inspection</a></p>
